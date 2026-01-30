@@ -1,0 +1,167 @@
+/* Tech Stack Section */
+.tech-stack {
+  padding: 100px 0;
+  background-color: #ffffff;
+  overflow: hidden;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.techstack-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 3;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: #3b82f6;
+  border-radius: 2px;
+}
+
+.logo-carousel {
+  width: 100%;
+  overflow: hidden;
+  padding: 40px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.logo-track {
+  display: flex;
+  gap: 30px;
+  width: max-content;
+  padding: 20px 0;
+  will-change: transform;
+  position: relative;
+  z-index: 2;
+}
+
+.logo-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  min-width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+  opacity: 1 !important; /* Ensure logos are always visible */
+}
+
+.logo-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.logo-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.logo-item:hover img {
+  transform: scale(1.15);
+}
+
+/* Dark Mode */
+.dark .tech-stack {
+  background-color: #0a0a0a;
+}
+
+.dark .section-title {
+  color: #e5e7eb;
+}
+
+.dark .logo-item {
+  background-color: #1e293b;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.dark .logo-item:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .logo-item {
+    min-width: 120px;
+    height: 120px;
+    padding: 20px;
+  }
+  
+  .logo-item img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .tech-stack {
+    padding: 60px 0;
+    min-height: auto;
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+  }
+  
+  .logo-item {
+    min-width: 100px;
+    height: 100px;
+    padding: 15px;
+  }
+  
+  .logo-item img {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .logo-track {
+    gap: 15px;
+  }
+}
+
+/* Ensure the animation doesn't cause layout shifts */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

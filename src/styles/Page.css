@@ -1,0 +1,48 @@
+/* Page container */
+.page-container {
+  min-height: 100vh;
+  padding: 8rem 2rem 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Page content */
+.page-content {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Back button */
+.back-button {
+  display: inline-block;
+  margin-bottom: 3rem;
+  color: #6b7280;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.back-button:hover {
+  color: #000000;
+}
+
+/* Dark mode */
+.dark .back-button {
+  color: #9ca3af;
+}
+
+.dark .back-button:hover {
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 6rem 1.5rem 3rem;
+  }
+  
+  .back-button {
+    margin-bottom: 2rem;
+  }
+}

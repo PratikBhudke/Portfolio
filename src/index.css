@@ -1,0 +1,67 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: white;
+  color: black;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #0a0a0a;
+  color: #e5e7eb;
+}
+
+body.dark a {
+  color: #e5e7eb;
+}
+
+/* SCROLL ANIMATION */
+.animate {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ✅ LAYOUT CONTAINER (FIXED) */
+.container {
+  max-width: 1350px;    /* ⬅ wider like Payal */
+  margin: 0 auto;
+  padding: 0 24px;      /* ⬅ smaller side padding */
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* FOOTER */
+.footer {
+  padding: 40px 0;
+  /* text-align: center;   */
+  font-size: 13px;
+  color: #6b7280;
+}
